@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Medium.ttf">
+            <string>Poppins-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" restorationIdentifier="HorizonCalendarPopView" id="2oG-fX-KhI" customClass="HorizonCalendarPopView" customModule="DemoCalendar" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dIn-qr-pa1">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="df3-cx-NBC">
+                            <rect key="frame" x="0.0" y="0.0" width="393" height="818"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <connections>
+                                <action selector="calenderHiddenClicked:" destination="2oG-fX-KhI" eventType="touchUpInside" id="GiK-ye-uJN"/>
+                            </connections>
+                        </button>
+                        <view opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Gvb-YI-yb3" customClass="CRView" customModule="DemoCalendar" customModuleProvider="target">
+                            <rect key="frame" x="40" y="224.66666666666663" width="313" height="403"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cUO-C6-91i">
+                                    <rect key="frame" x="0.0" y="0.0" width="313" height="358"/>
+                                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </view>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WkG-aA-P1L">
+                                    <rect key="frame" x="0.0" y="358" width="313" height="45"/>
+                                    <color key="backgroundColor" red="0.1058823529" green="0.23529411759999999" blue="0.51372549020000002" alpha="1" colorSpace="calibratedRGB"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="45" id="7Nx-Zc-TE3"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="16"/>
+                                    <state key="normal" title="SET">
+                                        <color key="titleColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="calendarDateSetClicked:" destination="2oG-fX-KhI" eventType="touchUpInside" id="2kr-OE-tY9"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="cUO-C6-91i" firstAttribute="top" secondItem="Gvb-YI-yb3" secondAttribute="top" id="5Yc-sW-B1l"/>
+                                <constraint firstAttribute="trailing" secondItem="WkG-aA-P1L" secondAttribute="trailing" id="PGJ-Dr-ZiW"/>
+                                <constraint firstItem="WkG-aA-P1L" firstAttribute="top" secondItem="cUO-C6-91i" secondAttribute="bottom" id="POB-bK-JQc"/>
+                                <constraint firstAttribute="trailing" secondItem="cUO-C6-91i" secondAttribute="trailing" id="QT4-33-AUV"/>
+                                <constraint firstItem="cUO-C6-91i" firstAttribute="leading" secondItem="Gvb-YI-yb3" secondAttribute="leading" id="RXA-du-FfY"/>
+                                <constraint firstItem="WkG-aA-P1L" firstAttribute="leading" secondItem="Gvb-YI-yb3" secondAttribute="leading" id="TD1-eC-Z9r"/>
+                                <constraint firstAttribute="bottom" secondItem="WkG-aA-P1L" secondAttribute="bottom" id="VKv-UV-Cmg"/>
+                                <constraint firstAttribute="width" secondItem="Gvb-YI-yb3" secondAttribute="height" multiplier="1:1" constant="-90" id="n2O-rW-IKj"/>
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="10"/>
+                                </userDefinedRuntimeAttribute>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="maskBounds" value="YES"/>
+                                <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                    <real key="value" value="1"/>
+                                </userDefinedRuntimeAttribute>
+                                <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                    <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </view>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="pH3-PQ-CLb"/>
+                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.5" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstItem="Gvb-YI-yb3" firstAttribute="leading" secondItem="pH3-PQ-CLb" secondAttribute="leading" constant="40" id="Eum-oj-wYa"/>
+                        <constraint firstItem="df3-cx-NBC" firstAttribute="trailing" secondItem="pH3-PQ-CLb" secondAttribute="trailing" id="Ra6-Fd-Oh5"/>
+                        <constraint firstItem="df3-cx-NBC" firstAttribute="bottom" secondItem="pH3-PQ-CLb" secondAttribute="bottom" id="cgN-fj-VOn"/>
+                        <constraint firstItem="df3-cx-NBC" firstAttribute="leading" secondItem="pH3-PQ-CLb" secondAttribute="leading" id="gdd-e5-0wl"/>
+                        <constraint firstItem="Gvb-YI-yb3" firstAttribute="centerY" secondItem="dIn-qr-pa1" secondAttribute="centerY" id="qG6-x5-pCI"/>
+                        <constraint firstItem="df3-cx-NBC" firstAttribute="top" secondItem="dIn-qr-pa1" secondAttribute="top" id="qZr-Yg-eTF"/>
+                        <constraint firstItem="pH3-PQ-CLb" firstAttribute="trailing" secondItem="Gvb-YI-yb3" secondAttribute="trailing" constant="40" id="vZX-Ln-x9Q"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="8Bv-PI-RR5"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="dIn-qr-pa1" firstAttribute="leading" secondItem="8Bv-PI-RR5" secondAttribute="leading" id="0Ug-jN-aQ3"/>
+                <constraint firstItem="dIn-qr-pa1" firstAttribute="trailing" secondItem="8Bv-PI-RR5" secondAttribute="trailing" id="Omc-al-6bv"/>
+                <constraint firstItem="dIn-qr-pa1" firstAttribute="top" secondItem="2oG-fX-KhI" secondAttribute="top" id="W9s-8e-LVA"/>
+                <constraint firstItem="dIn-qr-pa1" firstAttribute="bottom" secondItem="2oG-fX-KhI" secondAttribute="bottom" id="oaf-KG-i6Q"/>
+            </constraints>
+            <connections>
+                <outlet property="view_JBCalendar" destination="cUO-C6-91i" id="yPB-4R-hVE"/>
+            </connections>
+            <point key="canvasLocation" x="79" y="54"/>
+        </view>
+    </objects>
+</document>

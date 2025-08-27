@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="SAAvailableRetalCVCell" id="gTV-IL-0wX" customClass="SAAvailableRetalCVCell" customModule="DemoCalendar" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="160" height="160"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="160" height="160"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FFb-CC-jnY" customClass="CardViewWithShadow" customModule="DemoCalendar" customModuleProvider="target">
+                        <rect key="frame" x="10" y="10" width="140" height="140"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="QJF-Mi-M96">
+                                <rect key="frame" x="46.666666666666671" y="21.999999999999993" width="46.666666666666671" height="96.333333333333314"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_sa_car" translatesAutoresizingMaskIntoConstraints="NO" id="xRd-xH-guh">
+                                        <rect key="frame" x="1.3333333333333357" y="0.0" width="44" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="Wep-m1-D9R"/>
+                                            <constraint firstAttribute="width" constant="44" id="z9P-eq-z3X"/>
+                                        </constraints>
+                                    </imageView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="P9L-KG-VkF">
+                                        <rect key="frame" x="0.0" y="56" width="46.666666666666664" height="40.333333333333343"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Car" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gjM-Af-DMG">
+                                                <rect key="frame" x="10.333333333333334" y="0.0" width="26.333333333333329" height="19.333333333333332"/>
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$24/Hr" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vds-J3-iiO">
+                                                <rect key="frame" x="0.0" y="23.333333333333329" width="46.666666666666664" height="17"/>
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="QJF-Mi-M96" firstAttribute="centerX" secondItem="FFb-CC-jnY" secondAttribute="centerX" id="Fvh-G2-YAz"/>
+                            <constraint firstItem="QJF-Mi-M96" firstAttribute="centerY" secondItem="FFb-CC-jnY" secondAttribute="centerY" id="ePc-wt-OE9"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetWidth">
+                                <real key="value" value="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetHeight">
+                                <real key="value" value="-3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="hasShadow" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="FFb-CC-jnY" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="10" id="AN4-eX-c3i"/>
+                <constraint firstAttribute="bottom" secondItem="FFb-CC-jnY" secondAttribute="bottom" constant="10" id="BDL-Th-Q0P"/>
+                <constraint firstItem="FFb-CC-jnY" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="10" id="GMR-pi-FbU"/>
+                <constraint firstAttribute="trailing" secondItem="FFb-CC-jnY" secondAttribute="trailing" constant="10" id="iRo-gm-oUd"/>
+            </constraints>
+            <size key="customSize" width="199" height="160"/>
+            <connections>
+                <outlet property="img" destination="xRd-xH-guh" id="T5p-rH-4Ek"/>
+                <outlet property="lbl_hrRate" destination="vds-J3-iiO" id="dji-SO-cwu"/>
+                <outlet property="lbl_title" destination="gjM-Af-DMG" id="RhP-BI-f3X"/>
+                <outlet property="view_back" destination="FFb-CC-jnY" id="TtE-QF-jmL"/>
+            </connections>
+            <point key="canvasLocation" x="63.358778625954194" y="58.450704225352112"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="ic_sa_car" width="89" height="89"/>
+    </resources>
+</document>

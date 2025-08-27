@@ -1,0 +1,1020 @@
+{
+    "data": {
+        "onward": {
+            "status": 1,
+            "message": "Displaying Data",
+            "FlightSeatLopa": {
+                "Coulmns": "ABCDEF",
+                "Rows": "31",
+                "Space": "0",
+                "Seats": {
+                    "1A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "5A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "6A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "7A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "8A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "9A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "10A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "11A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "12A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "13A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "14A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "15A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "16A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "17A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "18A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "19A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "20A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "21A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "22A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "23A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "24A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "25A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "26A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "27A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "28A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "29A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "30A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "31A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "1B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "5B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "6B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "7B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "8B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "9B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "10B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "11B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "12B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "13B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "14B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "15B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "16B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "17B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "18B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "19B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "20B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "21B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "22B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "23B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "24B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "25B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "26B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "27B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "28B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "29B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "30B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "31B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "1C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "5C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "6C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "7C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "8C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "9C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "10C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "11C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "12C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "13C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "14C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "15C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "16C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "17C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "18C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "19C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "20C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "21C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "22C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "23C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "24C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "25C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "26C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "27C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "28C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "29C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "30C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "31C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "1D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "5D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "6D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "7D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "8D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "9D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "10D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "11D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "12D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "13D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "14D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "15D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "16D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "17D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "18D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "19D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "20D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "21D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "22D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "23D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "24D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "25D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "26D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "27D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "28D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "29D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "30D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "31D": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "1E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "5E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "6E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "7E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "8E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "9E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "10E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "11E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "12E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "13E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "14E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "15E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "16E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "17E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "18E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "19E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "20E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "21E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "22E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "23E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "24E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "25E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "26E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "27E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "28E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "29E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "30E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "31E": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "1F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "5F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "6F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "7F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "8F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "9F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "10F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "11F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "12F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "13F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "14F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "15F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "16F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "17F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "18F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "19F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "20F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 200,
+                        "EmgFlag": ""
+                    },
+                    "21F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "22F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "23F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "24F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "25F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "26F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "27F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "28F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "29F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 300,
+                        "EmgFlag": ""
+                    },
+                    "30F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "31F": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    }
+                },
+                "LopaToken": "1a9d5229acfa94ac023d868e904e344f"
+            }
+        },
+        "return": {
+            "status": 1,
+            "message": "Displaying Data",
+            "FlightSeatLopa": {
+                "Coulmns": "ABC",
+                "Rows": "4",
+                "Space": "1",
+                "Seats": {
+                    "1A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "2A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "3A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "4A": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 100,
+                        "EmgFlag": ""
+                    },
+                    "1B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "2B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "3B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "4B": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "1C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "2C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "3C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    },
+                    "4C": {
+                        "FLAG": "AVA",
+                        "SeatPrice": 0,
+                        "EmgFlag": ""
+                    }
+                },
+                "LopaToken": "cac06d576254d9538c749ebcea5505cc"
+            }
+        }
+    },
+    "msg": "Displaying Data",
+    "status": 1
+}
